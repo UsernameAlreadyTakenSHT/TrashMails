@@ -109,3 +109,4 @@ Provider logos are the services' own artwork (SVGs rasterized, or their favicon/
 
 [MIT](LICENSE), except the provider logos (`app/src/main/res/drawable-nodpi/logo_*.webp`): they are the artwork and
 trademarks of their respective services, used only to identify them, and are not covered by the license.
+The launcher icon's envelope is [Tabler Icons](https://github.com/tabler/tabler-icons)' `mail-filled`, also MIT.

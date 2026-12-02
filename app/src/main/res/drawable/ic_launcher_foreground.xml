@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Launcher foreground: an envelope, dark on the app's coral red, in the same flat style as the
+    author's other apps (MasterClock, Games, TrackStuff). The envelope is Tabler Icons' mail-filled (MIT).
+
+    The glyph's 24-unit box is scaled to 45dp around the centre, well inside the 66dp a launcher
+    never crops. One opaque shape, so the same drawable serves as the themed (monochrome) icon.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:pivotX="12"
+        android:pivotY="12"
+        android:scaleX="0.4167"
+        android:scaleY="0.4167">
+        <path
+            android:fillColor="#1D2028"
+            android:pathData="M22 7.535v9.465a3 3 0 0 1 -2.824 2.995l-.176 .005h-14a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-9.465l9.445 6.297l.116 .066a1 1 0 0 0 .878 0l.116 -.066l9.445 -6.297z M19 4c1.08 0 2.027 .57 2.555 1.427l-9.555 6.37l-9.555 -6.37a2.999 2.999 0 0 1 2.354 -1.42l.201 -.007h14z" />
+    </group>
+</vector>
