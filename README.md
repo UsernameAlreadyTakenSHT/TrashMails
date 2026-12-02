@@ -1,10 +1,17 @@
 # TrashMails
 
-> Personal project, built with AI assistance (Claude Code). Releases are published here on GitHub
-> (installable with [Obtainium](https://github.com/ImranR98/Obtainium)); an F-Droid submission is in
-> preparation. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+> [!WARNING]
+> For transparency: this project is developed with the help of AI (Claude Code). Review the code accordingly before relying on it.
 
-Android app to create and read disposable email inboxes from free providers:
+> [!NOTE]
+> Personal project: releases are published on GitHub; an F-Droid submission is in preparation. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
+
+Android app to create and read disposable email inboxes from free providers.
+
+<a href="https://github.com/UsernameAlreadyTakenSHT/TrashMails/releases/latest"><img src="branding/get-it-on-github.png" alt="Get it on GitHub" height="55"></a>
+<a href="https://apps.obtainium.imranr.dev/redirect.html?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2FUsernameAlreadyTakenSHT%2FTrashMails"><img src="branding/get-it-on-obtainium.png" alt="Get it on Obtainium" height="55"></a>
+
+## Providers
 
 | | Provider | Address | Notes | Privacy | Source |
 |---|---|---|---|---|---|
@@ -38,7 +45,9 @@ service comes back.
 - Retention rules, website, privacy policy and source repository of each provider behind an (i) button (retention shown again when removing an address)
 - Courtesy creation quota per rolling 24 h: 20 per provider (10 for mail.tm, 5 for Burner Kiwi)
 
-No backend, no tracking: the app only talks to the providers' public APIs. What stays on the device, in the
+## Privacy
+
+TrashMails collects nothing: no analytics, no ads, no trackers, no backend. The app only talks to the providers' public APIs. What stays on the device, in the
 app's private storage and excluded from Android backup (the app opts out altogether): the mail.tm account
 password, the tempmail.lol inbox tokens, the DropMail.me device token and restore keys (those secrets sealed
 with an Android Keystore key, AES-256-GCM), and the emails of
@@ -56,7 +65,7 @@ Requires Android Studio (or JDK 17+ and the Android SDK, API 37). Gradle runs on
 
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Minimum Android version: 10 (API 29).
 
-## Verifying a release APK
+## Verifying a release
 
 Release APKs are signed with one key; its certificate's SHA-256 fingerprint is
 
@@ -103,10 +112,9 @@ app/src/main/java/io/github/usernamealreadytakensht/trashmails/
 - tempmail.lol: `POST /v2/inbox/create` (`prefix`, `subdomain`), `GET /v2/inbox?token=` — the reply consumes the emails, so the app keeps them locally
 - DropMail.me: `POST /api/token/generate` (a free `af_` token per device), then GraphQL at `https://dropmail.me/api/graphql/<token>` (`domains`, `introduceSession`, `session`, `restoreAddress`, `sessions`) — mail lives with the 10-minute session, so the app keeps it locally
 
-Provider logos are the services' own artwork (SVGs rasterized, or their favicon/wordmark when that is all they publish).
+## Credits & Licensing
 
-## License
+- **Logo icon**: envelope from [Tabler Icons](https://github.com/tabler/tabler-icons) (`mail-filled`), MIT License.
+- **Provider logos** (`app/src/main/res/drawable-nodpi/logo_*.webp`): the services' own artwork (SVGs rasterized, or their favicon/wordmark when that is all they publish), trademarks of their respective services, used only to identify them and not covered by the project license.
 
-[MIT](LICENSE), except the provider logos (`app/src/main/res/drawable-nodpi/logo_*.webp`): they are the artwork and
-trademarks of their respective services, used only to identify them, and are not covered by the license.
-The launcher icon's envelope is [Tabler Icons](https://github.com/tabler/tabler-icons)' `mail-filled`, also MIT.
+Project licensed under the [MIT License](LICENSE), except the provider logos.
