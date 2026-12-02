@@ -1,0 +1,1 @@
+- Libraries updated (Android Gradle plugin, Kotlin, Compose, Lifecycle, Gradle); nothing changes in use
